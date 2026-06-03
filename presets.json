@@ -1,0 +1,23 @@
+[
+  {
+    "name": "AeroColor",
+    "red": 173,
+    "green": 92,
+    "blue": 241,
+    "master": 180
+  },
+  {
+    "name": "Portra",
+    "red": 128,
+    "green": 128,
+    "blue": 128,
+    "master": 180
+  },
+  {
+    "name": "Ektar",
+    "red": 128,
+    "green": 128,
+    "blue": 128,
+    "master": 180
+  }
+]
